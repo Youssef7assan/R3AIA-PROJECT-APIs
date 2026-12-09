@@ -432,14 +432,9 @@ ClinicAppointment
    https://localhost:5001/swagger
    ```
 
-### Default Admin Account
-On first run, the application seeds a default admin:
-| Field | Value |
-|---|---|
-| Email | `admin@r3aia.local` |
-| Password | `Admin@12345` |
+### Admin account
 
-> ⚠️ **Important:** Change the default admin password immediately in production.
+The application seeds a default admin account on first run. Set its email and password in configuration (or user secrets) before running, and change them before deploying. Never commit real credentials to `appsettings.json`.
 
 ---
 
